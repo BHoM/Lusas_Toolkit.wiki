@@ -10,3 +10,6 @@
 #### Bar
 #### Edge
 #### Surface
+
+### Structural Properties
+#### Constraint6DOF
