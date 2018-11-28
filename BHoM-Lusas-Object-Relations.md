@@ -13,7 +13,7 @@ The following outlines what BHoM type that corresponds to each of the Lusas type
 
 ## Properties
 
-|BHoM type | Lusas type | Notes | Read/Write |
+|BHoM type | Lusas type | Notes | Implementation |
 :---|:---|:---|:---|
 | Material | Isotropic Material | See material type for more details | <ul><li>[x] Read </li><li>[x] Write </li></ul>  | 
 | ISectionProperty | Geomtric Line | |<ul><li>[x] Read </li><li>[x] Write </li></ul>  |
