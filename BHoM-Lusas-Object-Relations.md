@@ -42,3 +42,17 @@ When a material is pushed to Lusas, a generic Isotropic Material will be created
 | BarTemperatureLoad | Temperature | Only uniform temperature supported |
 | AreaUniformalyDistributedLoad | Global Distributed - per unit area | If the LoadAxis is local, then Local Distributed - Area is used |
 | AreaTemperatureLoad | Temperature | Only uniform temperature supported |
+
+## Results
+
+|BHoM Type | Lusas Type | Default Axis |Notes |
+|-----------|----------|---------|--------|
+| NodeReaction | _NotSupported_ | Global | |
+| NodeDisplacement | _NotSupported_ | Global | |
+| BarForce | _NotSupported_ | Local | |
+| BarDeformation | _NotSupported_  | Local | |
+| BarStress | _NotSupported_ | Local | |
+| BarStrain | _NotSupported_ | Local | |
+| MeshResults | _NotSupported_ | - | |
+| GlobalReactions | _NotSupported_ | Global | |
+| ModalDynamics | _NotSupported_ | - | |
