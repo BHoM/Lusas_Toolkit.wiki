@@ -3,31 +3,59 @@ The following outlines what BHoM type that corresponds to each of the Lusas type
 ## Elements
 
 |BHoM type | Lusas type | Notes |
-|-----------|----------|---------|
+|:---|:---|:---|
 | Bar  | Line | Default is a ThickBeam| 
 | Node | Point | | |
-| MeshFace | _NotApplicable_ ||
-| FeMesh | _NotApplicable_ | | 
-| RigidLink | _NotSupported_ |  | 
+| MeshFace | _NotSupported_ ||
+| FeMesh | _NotSupported_ | | 
+| RigidLink | _NotImplemented_ |  | 
 | PanelPlanar | Surface | | 
 
 ## Properties
 
 |BHoM type | Lusas type | Notes |
-|-----------|----------|---------|
+:---|:---|:---|
 | Material | Isotropic Material | See material type for more details |
 | ISectionProperty | Geomtric Line | |
 | IProperty2D | Geometric Surface | |
-| LinkConstraint | _NotSupported_ | |
+| LinkConstraint | _NotImplemented_ | |
 
 ## Material type
 
 When a material is pushed to Lusas, a generic Isotropic Material will be created irrespective of the type provided. When the material object is pulled from Lusas, the type will default to Steel.
 
+## Section Properties
+### Steel Sections
+|BHoM Type | Lusas Type |Notes |
+:---|:---|:---|
+| RectangleSection | Rectanglular Sections - Solid | |
+| BoxSection | Rectangular Sections - Hollow Equal Thickness | |
+| FabricatedBoxSection | Rectangular Sections - Hollow Unequal Thickness | 1. Lusas does not support different flange thicknesses. When pushing the top flange thickness is used as the flange thickness. <br> 2. Lusas does not support a weld size, assumed to be the inner radius. </br>   |
+| CircleSection| Circular Sections - Solid| |
+| TubeSection | Circular Sections - Hollow | |
+| ISection| I Sections - Equal Flanges | |
+| TSection | TSection | |
+| FabricatedISection | I Sections - Unequal Flanges | Lusas does not support a weld size, assumed to be the root radius. |
+| AngleSection| L Sections - Single |  |
+| ChannelSection | C Sections - Unlipped | 1. Channel section implemented through section by profile <br> 2.Toe radius not supported by Lusas </br> |
+| ZSection | Z Sections - Unlipped | 1. Unequal flange thickness is not supported by Lusas, the flange thickness is used as the thickness when pushed. <br> 2. Toe radius is not supported by Lusas. </br> |
+| GeneralisedFabricatedBox | _NotSupported_ | |
+| FreeformSection | _NotImplemented_ | |
+| KiteSection | _NotSupported_ | |
+
+### Concrete Sections
+|BHoM Type | Lusas Type |Notes |
+:---|:---|:---|
+| CircularSection | _NotImplemented_ | |
+| FreeFormSection | _NotImplemented_ | |
+| RectangleSection | _NotImplemented_ | |
+| SectionFromProfile | _NotImplemented_ | |
+| TSection | _NotImplemented_ | |
+
 ## Loading
 
 |BHoM Type | Lusas  Type | Notes |
-|-----------|----------|---------|
+:---|:---|:---|
 | Loadcase | Load case | |
 | LoadCombinations | Load Combination |  |
 | GravityLoad | Body Force | |
@@ -46,13 +74,13 @@ When a material is pushed to Lusas, a generic Isotropic Material will be created
 ## Results
 
 |BHoM Type | Lusas Type | Default Axis |Notes |
-|-----------|----------|---------|--------|
-| NodeReaction | _NotSupported_ | Global | |
-| NodeDisplacement | _NotSupported_ | Global | |
-| BarForce | _NotSupported_ | Local | |
-| BarDeformation | _NotSupported_  | Local | |
-| BarStress | _NotSupported_ | Local | |
-| BarStrain | _NotSupported_ | Local | |
-| MeshResults | _NotSupported_ | - | |
-| GlobalReactions | _NotSupported_ | Global | |
-| ModalDynamics | _NotSupported_ | - | |
+:---|:---|:---|:---|
+| NodeReaction | _NotImplemented_ | Global | |
+| NodeDisplacement | _NotImplemented_  | Global | |
+| BarForce | _NotImplemented_  | Local | |
+| BarDeformation | _NotImplemented_ | Local | |
+| BarStress | _NotImplemented_ | Local | |
+| BarStrain | _NotImplemented_ | Local | |
+| MeshResults | _NotImplemented_ | - | |
+| GlobalReactions | _NotImplemented_ | Global | |
+| ModalDynamics | _NotImplemented_ | - | |
