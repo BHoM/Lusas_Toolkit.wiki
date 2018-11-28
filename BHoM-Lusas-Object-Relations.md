@@ -28,29 +28,29 @@ When a material is pushed to Lusas, a generic Isotropic Material will be created
 ### Steel Sections
 |BHoM Type | Lusas Type | Notes | Implementation |
 |:---|:---|:---|:---|
-| RectangleSection | Rectanglular Sections - Solid | |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
-| BoxSection | Rectangular Sections - Hollow Equal Thickness | |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
-| FabricatedBoxSection | Rectangular Sections - Hollow Unequal Thickness | 1. Lusas does not support different flange thicknesses. When pushing the top flange thickness is used as the flange thickness. <br> 2. Lusas does not support a weld size, assumed to be the inner radius. </br> |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
-| CircleSection| Circular Sections - Solid||<ul><li>[x] Read </li><li>[x] Write </li></ul> |
-| TubeSection | Circular Sections - Hollow | |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
-| ISection| I Sections - Equal Flanges | |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
-| TSection | TSection | |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
-| FabricatedISection | I Sections - Unequal Flanges | Lusas does not support a weld size, assumed to be the root radius.|<ul><li>[x] Read </li><li>[x] Write </li></ul> |
-| AngleSection| L Sections - Single | |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
-| ChannelSection | C Sections - Unlipped | 1. Channel section implemented through section by profile <br> 2.Toe radius not supported by Lusas </br> |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
-| ZSection | Z Sections - Unlipped | 1. Unequal flange thickness is not supported by Lusas, the flange thickness is used as the thickness when pushed. <br> 2. Toe radius is not supported by Lusas. </br>|<ul><li>[x] Read </li><li>[x] Write </li></ul> |
-| GeneralisedFabricatedBox | _NotSupported_ | |<ul><li>[ ] Read </li><li>[ ] Write </li></ul> |
-| FreeformSection | _NotImplemented_ | |<ul><li>[ ] Read </li><li>[ ] Write </li></ul> |
-| KiteSection | _NotSupported_ | |<ul><li>[ ] Read </li><li>[ ] Write </li></ul> |
+| RectangleProfile | Rectanglular Sections - Solid | |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
+| BoxProfile | Rectangular Sections - Hollow Equal Thickness | |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
+| FabricatedBoxProfile | Rectangular Sections - Hollow Unequal Thickness | 1. Lusas does not support different flange thicknesses. When pushing the top flange thickness is used as the flange thickness. <br> 2. Lusas does not support a weld size, assumed to be the inner radius. </br> |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
+| CircleProfile| Circular Sections - Solid||<ul><li>[x] Read </li><li>[x] Write </li></ul> |
+| TubeProfile | Circular Sections - Hollow | |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
+| IProfile| I Sections - Equal Flanges | |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
+| TProfile | TSection | |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
+| FabricatedIProfile | I Sections - Unequal Flanges | Lusas does not support a weld size, assumed to be the root radius.|<ul><li>[x] Read </li><li>[x] Write </li></ul> |
+| AngleProfile| L Sections - Single | |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
+| ChannelProfile | C Sections - Unlipped | 1. Channel section implemented through section by profile <br> 2.Toe radius not supported by Lusas </br> |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
+| ZProfile | Z Sections - Unlipped | 1. Unequal flange thickness is not supported by Lusas, the flange thickness is used as the thickness when pushed. <br> 2. Toe radius is not supported by Lusas. </br>|<ul><li>[x] Read </li><li>[x] Write </li></ul> |
+| GeneralisedFabricatedBoxProfile | _NotSupported_ | |<ul><li>[ ] Read </li><li>[ ] Write </li></ul> |
+| FreeformProfile | _NotImplemented_ | |<ul><li>[ ] Read </li><li>[ ] Write </li></ul> |
+| KiteProfile | _NotSupported_ | |<ul><li>[ ] Read </li><li>[ ] Write </li></ul> |
 
 ### Concrete Sections
 |BHoM Type | Lusas Type | Notes | Implementation |
 :---|:---|:---|:---|
-| CircularSection | _NotImplemented_ | |<ul><li>[ ] Read </li><li>[ ] Write </li></ul> |
-| FreeFormSection | _NotImplemented_ | |<ul><li>[ ] Read </li><li>[ ] Write </li></ul> |
-| RectangleSection | _NotImplemented_ | |<ul><li>[ ] Read </li><li>[ ] Write </li></ul> |
+| CircularProfile | _NotImplemented_ | |<ul><li>[ ] Read </li><li>[ ] Write </li></ul> |
+| FreeFormProfile | _NotImplemented_ | |<ul><li>[ ] Read </li><li>[ ] Write </li></ul> |
+| RectangleProfile | _NotImplemented_ | |<ul><li>[ ] Read </li><li>[ ] Write </li></ul> |
 | SectionFromProfile | _NotImplemented_ | |<ul><li>[ ] Read </li><li>[ ] Write </li></ul> |
-| TSection | _NotImplemented_ | |<ul><li>[ ] Read </li><li>[ ] Write </li></ul> |
+| TProfile | _NotImplemented_ | |<ul><li>[ ] Read </li><li>[ ] Write </li></ul> |
 
 ## Loading
 
