@@ -75,12 +75,12 @@ When a material is pushed to Lusas, a generic Isotropic Material will be created
 
 |BHoM Type | Lusas Type | Default Axis |Notes | Implementation |
 :---|:---|:---|:---|:---|
-| NodeReaction | _NotImplemented_ | Global | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| NodeDisplacement | _NotImplemented_  | Global | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| BarForce | _NotImplemented_  | Local | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| BarDeformation | _NotImplemented_ | Local | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| BarStress | _NotImplemented_ | Local | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| BarStrain | _NotImplemented_ | Local | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| MeshResults | _NotImplemented_ | - | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| GlobalReactions | _NotImplemented_ | Global | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| ModalDynamics | _NotImplemented_ | - | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| NodeReaction | _NotImplemented_ | Global | | <ul><li>[ ] Read </li></ul>  | 
+| NodeDisplacement | _NotImplemented_  | Global | | <ul><li>[ ] Read </li></ul>  | 
+| BarForce | _NotImplemented_  | Local | | <ul><li>[ ] Read </li></ul>  | 
+| BarDeformation | _NotImplemented_ | Local | | <ul><li>[ ] Read </li></ul>  | 
+| BarStress | _NotImplemented_ | Local | | <ul><li>[ ] Read </li></ul>  | 
+| BarStrain | _NotImplemented_ | Local | | <ul><li>[ ] Read </li></ul>  | 
+| MeshResults | _NotImplemented_ | - | | <ul><li>[ ] Read </li></ul>  | 
+| GlobalReactions | _NotImplemented_ | Global | | <ul><li>[ ] Read </li></ul>  | 
+| ModalDynamics | _NotImplemented_ | - | | <ul><li>[ ] Read </li></ul>  | 
