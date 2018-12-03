@@ -10,6 +10,6 @@ The Lusas_Toolkit contains methods for Pushing and Pulling BHoM Objects to Lusas
 
 - For comparison tables of the BHoM and Lusas types and the level of implementation see [this page](https://github.com/BuroHappoldEngineering/Lusas_Toolkit/wiki/BHoM-Lusas-Object-Relations)
 
-- For features of the adapter specific to GSA see [this page](https://github.com/BuroHappoldEngineering/Lusas_Toolkit/wiki/Lusas-Specific-Adapter-Features)
+- For features of the adapter specific to Lusas see [this page](https://github.com/BuroHappoldEngineering/Lusas_Toolkit/wiki/Lusas-Specific-Adapter-Features)
 
 - For examples of how to use BHoM see [this page](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/Using-the-BHoM)
