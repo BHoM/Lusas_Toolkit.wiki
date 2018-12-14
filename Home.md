@@ -1,15 +1,19 @@
-The Lusas_Toolkit contains methods for Pushing and Pulling BHoM Objects to Lusas. The toolkit is built and tested for Lusas 17.0-2.
+The Lusas_Toolkit contains methods for Pushing and pulling various BHoM Objects to Lusas. The toolkit is built and tested for Lusas_Toolkit 17-0.2.
 
 ## General information
 
-- For general information about the BHoM adapter scheme please see [this page](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/The-Adapter-Interface).
 
-- For general information about the adapters communication with structural packages please see [this page](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/Structural-Adapters).
+- [Using the BHoM](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/Using-the-BHoM#key-concept)
 
-- For information about the structural conventions used in the BHoM please see [this page](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/BHoM-Structural-Conventions).
+- [Structural Conventions](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/BHoM-Structural-Conventions).
 
-- For comparison tables of the BHoM and Lusas types and the level of implementation see [this page](https://github.com/BuroHappoldEngineering/Lusas_Toolkit/wiki/BHoM-Lusas-Object-Relations)
+- [BHoM Adapter - General](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/The-Adapter-Interface).
 
-- For features of the adapter specific to Lusas see [this page](https://github.com/BuroHappoldEngineering/Lusas_Toolkit/wiki/Lusas-Specific-Adapter-Features)
+- [Structural Adapters](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/Structural-Adapters).
 
-- For examples of how to use BHoM see [this page](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/Using-the-BHoM)
+- [Comparison tables of the BHoM and Robot types](https://github.com/BuroHappoldEngineering/Lusas_Toolkit/wiki/BHoM-Robot-object-relations)
+
+- [Known issues](https://github.com/BHoM/Lusas_Toolkit/wiki/Known-Issues)
+
+- [Robot specific features](https://github.com/BHoM/Lusas_Toolkit/wiki/Lusas-Specific-Adapter-Features)
+
