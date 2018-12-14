@@ -11,7 +11,7 @@ The Lusas_Toolkit contains methods for Pushing and pulling various BHoM Objects 
 
 - [Structural Adapters](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/Structural-Adapters).
 
-- [Comparison tables of the BHoM and Robot types](https://github.com/BuroHappoldEngineering/Lusas_Toolkit/wiki/BHoM-Robot-object-relations)
+- [Comparison tables of the BHoM and Lusas types](https://github.com/BuroHappoldEngineering/Lusas_Toolkit/wiki/BHoM-Robot-object-relations)
 
 - [Known issues](https://github.com/BHoM/Lusas_Toolkit/wiki/Known-Issues)
 
