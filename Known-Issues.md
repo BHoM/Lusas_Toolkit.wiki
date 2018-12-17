@@ -1,3 +1,18 @@
-Expand on Lusas_Toolkit specific issues.
+For general issues identified and planned to be fixed see [the issue page](https://github.com/BHoM/Lusas_Toolkit/issues).
 
-Banned characters on object names such as '/', '\' and '|'
+There are some known limitations with the Lusas object model that may result in information being lost when pushing to the software. The known limitations are outlined below.
+
+It is important that **all unique** section properties, materials, constraints and releases have a **unique name**, to be able to push all objects to Lusas. Objects with the same name will be treated as the same object.
+
+## General
+### Naming of objects
+Not all objects in Lusas can be forced to have an ID, therefore we have used the naming of objects to store the AdapterID and additional information (such as releases). 
+
+Therefore, the following characters are to not be used in object names:
+- "/"
+- "\"
+- "|"
+
+This is logged in [#138](https://github.com/BHoM/Lusas_Toolkit/issues/138)
+
+To be updated once test scripts are used.
