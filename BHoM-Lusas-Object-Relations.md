@@ -17,7 +17,7 @@ The following outlines what BHoM type that corresponds to each of the Lusas type
 :---|:---|:---|:---|
 | Material | Isotropic Material | See material type for more details | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |  
 | ISectionProperty | Geomtric Line | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| IProperty2D | Geometric Surface | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| SurfaceProperty | Geometric Surface | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | LinkConstraint | _NotImplemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
 ## Material type
