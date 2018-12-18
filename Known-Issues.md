@@ -16,3 +16,9 @@ Therefore, the following characters are to not be used in object names:
 This is logged in [#138](https://github.com/BHoM/Lusas_Toolkit/issues/138)
 
 To be updated once test scripts are used.
+
+## Deletion
+### Constraints
+When deleting Constraint4DOF or Constraint6DOF, all constraints in Lusas will be deleted. 
+
+//we could check the assignments, but what if it was assigned to both?
