@@ -10,7 +10,7 @@ Not all objects in Lusas can be forced to have an ID, therefore we have used the
 
 Therefore, the following characters are to not be used in object names:
 - "/"
-- "\"
+- "\\"
 - "|"
 
 This is logged in [#138](https://github.com/BHoM/Lusas_Toolkit/issues/138)
