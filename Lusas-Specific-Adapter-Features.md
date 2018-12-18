@@ -29,7 +29,7 @@ Lusas property objects naming conventions are summarised in the following table:
 | Geometric Line | `"G" + sectionProperty.CustomData[AdapterID] + "/" sectionProperty.Name;` | G1/SHS 200x200x10 |
 | Geometric Surface | `"G" + property2D.CustomData[AdapterId] + "/" + property2D.Name;` | G2/20mm |
 | Line Mesh | `"Me" + meshSettings1D.CustomData[AdapterID] + "/" + meshSettings1D.Name + "\\" + bar.FEAType.ToString() + "\|" + bar.barRelease.StartRelease + "," bar.barRelease.EndRelease;` | Me1/ExampleMesh\\Flexural|MyMz,MyMz |
-| Local Coordinate | `"L" + bar.CustomData[AdapterID] + "/ LocalAxis";` | L1/LocalAxis |
+| Local Coordinate | `"L" + bar.CustomData[AdapterID] + "/" LocalAxis";` | L1/LocalAxis |
 | Material | `"M" + material.CustomData[AdapterID] + "/" material.Name;` | M1/S355 |
 | Support | `"Sp" + constraint.CustomData[AdapterID] + "/" + constraint.Name;` | Sp1/Pinned |
 | Surface Mesh | `"Me" + meshSettings2D.CustomData[AdapterId] + "/" + meshSettings2D.Name;` | Me1/4x4_divisions |
