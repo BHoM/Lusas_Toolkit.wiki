@@ -50,7 +50,7 @@ The following loads that use a distance parameter are relative (0 ≤ x ≤ 1.0)
 - `BarDistributedLoad`
 - `BarPointLoad`
 
-### Naming Conventions
+### Load Naming Conventions
 Lusas load objects naming conventions are summarised in the following table:
 
 |Lusas Object | Convention | Implementation |
