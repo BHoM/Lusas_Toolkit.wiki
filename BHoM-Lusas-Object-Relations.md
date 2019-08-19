@@ -76,9 +76,9 @@ When a material is pushed to Lusas, a generic Isotropic Material will be created
 
 |BHoM Type | Lusas Type | Default Axis |Notes | Implementation |
 :---|:---|:---|:---|:---|
-| NodeReaction | _NotImplemented_ | Global | | <ul><li>[ ] Read </li></ul>  | 
+| NodeReaction | _NotImplemented_ | Global | | <ul><li>[x] Read </li></ul>  | 
 | NodeDisplacement | _NotImplemented_  | Global | | <ul><li>[ ] Read </li></ul>  | 
-| BarForce | _NotImplemented_  | Local | | <ul><li>[ ] Read </li></ul>  | 
+| BarForce | _NotImplemented_  | Local | | <ul><li>[x] Read </li></ul>  | 
 | BarDeformation | _NotImplemented_ | Local | | <ul><li>[ ] Read </li></ul>  | 
 | BarStress | _NotImplemented_ | Local | | <ul><li>[ ] Read </li></ul>  | 
 | BarStrain | _NotImplemented_ | Local | | <ul><li>[ ] Read </li></ul>  | 
