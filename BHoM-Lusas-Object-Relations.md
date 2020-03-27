@@ -15,8 +15,8 @@ The following outlines what BHoM type that corresponds to each of the Lusas type
 
 |BHoM type | Lusas type | Notes | Implementation |
 :---|:---|:---|:---|
-| Material | Isotropic or Orthotropic | See Material type for more details | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |  
-| ISectionProperty | Geomtric Line | See Section Properties for more details |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| Material | Isotropic or Orthotropic | See [Materials](https://github.com/BHoM/Lusas_Toolkit/wiki/BHoM-Lusas-Object-Relations#material) for more details | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |  
+| ISectionProperty | Geomtric Line | See [Section Properties](https://github.com/BHoM/Lusas_Toolkit/wiki/BHoM-Lusas-Object-Relations#section-properties) for more details |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | SurfaceProperty | Geometric Surface | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | LinkConstraint | _NotImplemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
