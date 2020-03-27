@@ -80,8 +80,11 @@ When a material is pushed to Lusas, a generic Isotropic Material will be created
 | NodeDisplacement | Displacement - Nodal | Global | | <ul><li>[x] Read </li></ul>  | 
 | BarForce | Force/Moment - Thick 3D Beam | Local | | <ul><li>[x] Read </li></ul>  | 
 | BarDeformation | Displacement - Feature Extreme | Local | | <ul><li>[x] Read </li></ul>  | 
-| BarStress | _NotImplemented_ | Local | | <ul><li>[x] Read </li></ul>  | 
-| BarStrain | _NotImplemented_ | Local | | <ul><li>[x] Read </li></ul>  | 
-| MeshResults | _NotImplemented_ | - | | <ul><li>[ ] Read </li></ul>  | 
+| BarStress | Stress - Thick 3D Beam | Local | | <ul><li>[x] Read </li></ul>  | 
+| BarStrain | Strain- Thick 3D Beam | Local | | <ul><li>[x] Read </li></ul>  | 
+| MeshDisplacement | Displacement - Feature Extreme | - | | <ul><li>[x] Read </li></ul>  | 
+| MeshForce | Force/Moment - Thick Shell | - | | <ul><li>[x] Read </li></ul>  | 
+| MeshStress | Stress - Thick Shell | - | | <ul><li>[x] Read </li></ul>  | 
+| MeshVonMises | Various | - | | <ul><li>[x] Read </li></ul>  | 
 | GlobalReactions | _NotImplemented_ | Global | | <ul><li>[ ] Read </li></ul>  | 
 | ModalDynamics | _NotImplemented_ | - | | <ul><li>[ ] Read </li></ul>  | 
