@@ -14,12 +14,15 @@ The FEMesh is not supported by Lusas which uses it's own meshing algorithim with
 - `MeshSettings1D`
 - `MeshSettings2D`
 
-MeshSettings2D have not been fully integrated in to PanelPlanar objects, and therefore can only be pushed as MeshSettings2D.
-
 MeshSettings1D are fully integrated in to Bar objects, the following points are worth noting:
 1. The Mesh1DSettings are stored in the CustomData for Bar objects
 2. It is stored under the "Mesh" key
-3. Some properties of a Lusas Mesh Object (OrientationAngle, FEAType and BarReleases) are properties of the Bar object. Therefore, multiple mesh objects may be created to accommodate different configurations. See (LINK TO NAMING CONVENTIONS).
+3. Some properties of a Lusas Mesh Object (OrientationAngle, FEAType and BarReleases) are properties of the Bar object. Therefore, multiple mesh objects may be created to accommodate different configurations. See [naming conventions](https://github.com/BHoM/Lusas_Toolkit/wiki/Lusas-Specific-Adapter-Features#naming-conventions-1).
+![Mesh1DSettings](https://github.com/BuroHappoldEngineering/BuroHappold_documentation/blob/master/Videos/Lusas_Toolkit/Mesh1DSettings.gif)
+
+
+MeshSettings2D have not been fully integrated in to PanelPlanar objects, and therefore can only be pushed as MeshSettings2D.
+![Mesh2DSettings](https://github.com/BuroHappoldEngineering/BuroHappold_documentation/blob/master/Videos/Lusas_Toolkit/MeshSettings2D.gif)
 
 ### Naming Conventions
 Lusas property objects naming conventions are summarised in the following table:
