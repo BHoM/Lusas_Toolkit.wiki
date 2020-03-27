@@ -25,7 +25,7 @@ The following outlines what BHoM type that corresponds to each of the Lusas type
 When a material is pushed to Lusas, a generic Isotropic Material will be created irrespective of the type provided. When the material object is pulled from Lusas, the type will default to Steel.
 
 ## Section Properties
-### Steel Sections
+### Profiles
 |BHoM Type | Lusas Type | Notes | Implementation |
 |:---|:---|:---|:---|
 | RectangleProfile | Rectanglular Sections - Solid | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
@@ -44,14 +44,14 @@ When a material is pushed to Lusas, a generic Isotropic Material will be created
 | FreeformProfile | _NotImplemented_ | | <ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | KiteProfile | _NotSupported_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
-### Concrete Sections
+### Sections
 |BHoM Type | Lusas Type | Notes | Implementation |
 :---|:---|:---|:---|
-| CircularProfile | _NotImplemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| FreeFormProfile | _NotImplemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| RectangleProfile | _NotImplemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| SectionFromProfile | _NotImplemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| TProfile | _NotImplemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| SteelSection| GeometricLine | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| ConcreteSection| GeometricLine | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| TimberSection| GeometricLine | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| AluminiumSection| GeometricLine | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| GenericSection| GeometricLine | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
 ## Loading
 
@@ -62,12 +62,12 @@ When a material is pushed to Lusas, a generic Isotropic Material will be created
 | GravityLoad | Body Force ||<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | PointForce | Concentrated Load ||<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | PointDisplacement | Prescribed Displacement | This can be applied to lines and surfaces in Lusas, if pulled this will return an error |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| PointAcceleration | _Not Implemented_ | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| PointVelocity | _Not Implemented_ | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| PointAcceleration | _Not Implemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| PointVelocity | _Not Implemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | BarUniformlyDistributedLoad | Global Distributed - Per unit Length | If the LoadAxis is Local, then Local Distributed - Line is used | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | BarVaryingDistributedLoad | Internal Beam Distributed | Will create one load per each non-zero component in the Force Vector and the same for the Moment vector | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | BarPointLoad | Internal Beam Point | |  <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| BarPrestressLoad | _NotImplemented_ |  |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| BarPrestressLoad | _NotImplemented_ |  |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | BarTemperatureLoad | Temperature | Only uniform temperature supported |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | AreaUniformalyDistributedLoad | Global Distributed - per unit area | If the LoadAxis is local, then Local Distributed - Area is used |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | AreaTemperatureLoad | Temperature | Only uniform temperature supported |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
@@ -76,12 +76,12 @@ When a material is pushed to Lusas, a generic Isotropic Material will be created
 
 |BHoM Type | Lusas Type | Default Axis |Notes | Implementation |
 :---|:---|:---|:---|:---|
-| NodeReaction | _NotImplemented_ | Global | | <ul><li>[x] Read </li></ul>  | 
-| NodeDisplacement | _NotImplemented_  | Global | | <ul><li>[ ] Read </li></ul>  | 
-| BarForce | _NotImplemented_  | Local | | <ul><li>[x] Read </li></ul>  | 
-| BarDeformation | _NotImplemented_ | Local | | <ul><li>[ ] Read </li></ul>  | 
-| BarStress | _NotImplemented_ | Local | | <ul><li>[ ] Read </li></ul>  | 
-| BarStrain | _NotImplemented_ | Local | | <ul><li>[ ] Read </li></ul>  | 
+| NodeReaction | Reaction - Nodal | Global | | <ul><li>[x] Read </li></ul>  | 
+| NodeDisplacement | Displacement - Nodal | Global | | <ul><li>[x] Read </li></ul>  | 
+| BarForce | Force/Moment - Thick 3D Beam | Local | | <ul><li>[x] Read </li></ul>  | 
+| BarDeformation | Displacement - Feature Extreme | Local | | <ul><li>[x] Read </li></ul>  | 
+| BarStress | _NotImplemented_ | Local | | <ul><li>[x] Read </li></ul>  | 
+| BarStrain | _NotImplemented_ | Local | | <ul><li>[x] Read </li></ul>  | 
 | MeshResults | _NotImplemented_ | - | | <ul><li>[ ] Read </li></ul>  | 
 | GlobalReactions | _NotImplemented_ | Global | | <ul><li>[ ] Read </li></ul>  | 
 | ModalDynamics | _NotImplemented_ | - | | <ul><li>[ ] Read </li></ul>  | 
