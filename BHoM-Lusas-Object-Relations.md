@@ -15,14 +15,21 @@ The following outlines what BHoM type that corresponds to each of the Lusas type
 
 |BHoM type | Lusas type | Notes | Implementation |
 :---|:---|:---|:---|
-| Material | Isotropic Material | See material type for more details | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |  
-| ISectionProperty | Geomtric Line | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| Material | Isotropic or Orthotropic | See Material type for more details | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |  
+| ISectionProperty | Geomtric Line | See Section Properties for more details |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | SurfaceProperty | Geometric Surface | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | LinkConstraint | _NotImplemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
-## Material type
-
-When a material is pushed to Lusas, a generic Isotropic Material will be created irrespective of the type provided. When the material object is pulled from Lusas, the type will default to Steel.
+## Material
+When a material is pushed to Lusas, a generic Isotropic or Orthotropic material will be created irrespective of the type provided. When the material object is pulled from Lusas, the type will default to GenericIsotropic or GenericOrthotropic.
+|BHoM Type | Lusas Type | Notes | Implementation |
+|:---|:---|:---|:---|
+| Steel | Isotropic | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| Concrete | Isotropic | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| Timber | Orhotropic | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| Aluminium | Isotorpic ||<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| GenericIsoptropic | Isotropic | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| GenericOrthotropic | Orthotropic | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
 ## Section Properties
 ### Profiles
@@ -69,7 +76,7 @@ When a material is pushed to Lusas, a generic Isotropic Material will be created
 | BarPointLoad | Internal Beam Point | |  <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | BarPrestressLoad | _NotImplemented_ |  |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | BarTemperatureLoad | Temperature | Only uniform temperature supported |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| AreaUniformalyDistributedLoad | Global Distributed - per unit area | If the LoadAxis is local, then Local Distributed - Area is used |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| AreaUniformlyDistributedLoad | Global Distributed - per unit area | If the LoadAxis is local, then Local Distributed - Area is used |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | AreaTemperatureLoad | Temperature | Only uniform temperature supported |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
 ## Results
@@ -79,12 +86,12 @@ When a material is pushed to Lusas, a generic Isotropic Material will be created
 | NodeReaction | Reaction - Nodal | Global | | <ul><li>[x] Read </li></ul>  | 
 | NodeDisplacement | Displacement - Nodal | Global | | <ul><li>[x] Read </li></ul>  | 
 | BarForce | Force/Moment - Thick 3D Beam | Local | | <ul><li>[x] Read </li></ul>  | 
-| BarDeformation | Displacement - Feature Extreme | Local | | <ul><li>[x] Read </li></ul>  | 
+| BarDeformation | Displacement - Feature Extreme | Global| | <ul><li>[x] Read </li></ul>  | 
 | BarStress | Stress - Thick 3D Beam | Local | | <ul><li>[x] Read </li></ul>  | 
 | BarStrain | Strain- Thick 3D Beam | Local | | <ul><li>[x] Read </li></ul>  | 
-| MeshDisplacement | Displacement - Feature Extreme | - | | <ul><li>[x] Read </li></ul>  | 
-| MeshForce | Force/Moment - Thick Shell | - | | <ul><li>[x] Read </li></ul>  | 
-| MeshStress | Stress - Thick Shell | - | | <ul><li>[x] Read </li></ul>  | 
-| MeshVonMises | Various | - | | <ul><li>[x] Read </li></ul>  | 
+| MeshDisplacement | Displacement - Feature Extreme | Global | | <ul><li>[x] Read </li></ul>  | 
+| MeshForce | Force/Moment - Thick Shell | Local | | <ul><li>[x] Read </li></ul>  | 
+| MeshStress | Stress - Thick Shell | Local | | <ul><li>[x] Read </li></ul>  | 
+| MeshVonMises | Various | Local | | <ul><li>[x] Read </li></ul>  | 
 | GlobalReactions | _NotImplemented_ | Global | | <ul><li>[ ] Read </li></ul>  | 
 | ModalDynamics | _NotImplemented_ | - | | <ul><li>[ ] Read </li></ul>  | 
