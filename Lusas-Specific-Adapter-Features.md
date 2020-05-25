@@ -1,3 +1,11 @@
+## Starting the adapter
+With the introduction of Lusas180, there has been a shift in how the LusasAdapter is initialised. 
+1. Have a Lusas .mdl file specified in a file path for the Adapter component 
+2. Open a session of Lusas170 or Lusas180, closed any dialogue boxes
+3. Active the boolean toggle 
+4. The Adapter can now be used the same as any other BHoM Adapter
+
+
 ## Elements
 ### Naming Conventions
 Lusas geometry objects (points, lines and surfaces) naming conventions are summarised in the following table:
@@ -21,7 +29,7 @@ MeshSettings1D are fully integrated in to Bar objects, the following points are 
 ![Mesh1DSettings](https://github.com/BuroHappoldEngineering/BuroHappold_documentation/blob/master/Videos/Lusas_Toolkit/Mesh1DSettings.gif)
 
 
-MeshSettings2D have not been fully integrated in to PanelPlanar objects, and therefore can only be pushed as MeshSettings2D.
+MeshSettings2D are stored under the "Mesh" key for Panel objects. These will be pushed as a dependency once [this pull request is merged.](https://github.com/BHoM/Lusas_Toolkit/pull/251)
 ![Mesh2DSettings](https://github.com/BuroHappoldEngineering/BuroHappold_documentation/blob/master/Videos/Lusas_Toolkit/MeshSettings2D.gif)
 
 ### Naming Conventions
