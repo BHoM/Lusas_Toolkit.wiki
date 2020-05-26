@@ -6,6 +6,9 @@ With the introduction of Lusas180, there has been a shift in how the LusasAdapte
 4. The Adapter can now be used the same as any other BHoM Adapter
 ![LusasAdapter demonstration](https://github.com/BuroHappoldEngineering/BuroHappold_documentation/blob/master/Videos/Lusas_Toolkit/LusasAdapterDemo.gif)
 
+
+**Note* Some versions of Lusas180 may raise issues when using the Adapter. A registry file (.reg) may be required and can be acquired by contacting Lusas.
+
 ## Elements
 ### Naming Conventions
 Lusas geometry objects (points, lines and surfaces) naming conventions are summarised in the following table:
