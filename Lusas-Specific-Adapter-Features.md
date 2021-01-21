@@ -1,7 +1,7 @@
 ## Starting the adapter
 With the introduction of Lusas180, there has been a shift in how the LusasAdapter is initialised. 
 1. Have a Lusas .mdl file specified in a file path for the Adapter component 
-2. Open a session of Lusas170 or Lusas180, close any dialogue boxes
+2. Open a session of Lusas, close any dialogue boxes
 3. Active the boolean toggle 
 4. The Adapter can now be used the same as any other BHoM Adapter
 ![LusasAdapter demonstration](https://github.com/BuroHappoldEngineering/BuroHappold_documentation/blob/master/Videos/Lusas_Toolkit/LusasAdapterDemo.gif)
