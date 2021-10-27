@@ -1,4 +1,4 @@
-The Lusas_Toolkit contains methods for Pushing and pulling various BHoM Objects to Lusas. The toolkit is built and tested for Lusas_Toolkit 17-0.2.
+The Lusas_Toolkit contains methods for Pushing and pulling various BHoM Objects to Lusas.
 
 ## General information
 
