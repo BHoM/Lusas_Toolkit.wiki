@@ -4,7 +4,7 @@ With the introduction of Lusas180, there has been a shift in how the LusasAdapte
 2. Open a session of Lusas, close any dialogue boxes
 3. Active the boolean toggle 
 4. The Adapter can now be used the same as any other BHoM Adapter
-![LusasAdapter demonstration](https://github.com/BHoM/documentation/blob/master/wiki/videos/Lusas_Toolkit/LusasAdapterDemo.gif)
+![LusasAdapter demonstration](https://github.com/BHoM/documentation/blob/main/wiki/videos/Lusas_Toolkit/LusasAdapterDemo.gif)
 
 
 **Note* Some versions of Lusas180 may raise issues when using the Adapter. A registry file (.reg) may be required and can be acquired by contacting Lusas.
@@ -19,11 +19,11 @@ MeshSettings1D are fully integrated in to Bar objects, the following points are 
 1. The Mesh1DSettings are stored in the CustomData for Bar objects
 2. It is stored under the "Mesh" key
 3. Some properties of a Lusas Mesh Object (OrientationAngle, FEAType and BarReleases) are properties of the Bar object. Therefore, multiple mesh objects may be created to accommodate different configurations. See [naming conventions](https://github.com/BHoM/Lusas_Toolkit/wiki/Lusas-Specific-Adapter-Features#naming-conventions-1).
-![Mesh1DSettings](https://github.com/BHoM/documentation/blob/master/wiki/videos/Lusas_Toolkit/Mesh1DSettings.gif)
+![Mesh1DSettings](https://github.com/BHoM/documentation/blob/main/wiki/videos/Lusas_Toolkit/Mesh1DSettings.gif)
 
 
 MeshSettings2D are stored under the "Mesh" key for Panel objects. These will be pushed as a dependency once [this pull request is merged.](https://github.com/BHoM/Lusas_Toolkit/pull/251)
-![Mesh2DSettings](https://github.com/BHoM/documentation/blob/master/wiki/videos/Lusas_Toolkit/MeshSettings2D.gif)
+![Mesh2DSettings](https://github.com/BHoM/documentation/blob/main/wiki/videos/Lusas_Toolkit/MeshSettings2D.gif)
 
 ## Loads
 ### Loadcase/LoadCombination Numbering
