@@ -87,6 +87,8 @@ When a material is pushed to Lusas, a generic Isotropic or Orthotropic material 
 :---|:---|:---|:---|:---|
 | NodeReaction | Reaction - Nodal | Global | | <ul><li>[x] Read </li></ul>  | 
 | NodeDisplacement | Displacement - Nodal | Global | | <ul><li>[x] Read </li></ul>  | 
+| NodeVelocity | _NotImplemented_ | - | | <ul><li>[ ] Read </li></ul>  |
+| NodeAcceleratiopn | _NotImplemented_ | - | | <ul><li>[ ] Read </li></ul>  | 
 | BarForce | Force/Moment - Thick 3D Beam | Local | | <ul><li>[x] Read </li></ul>  | 
 | BarDeformation | Displacement - Feature Extreme | Global| | <ul><li>[x] Read </li></ul>  | 
 | BarStress | Stress - Thick 3D Beam | Local | | <ul><li>[x] Read </li></ul>  | 
